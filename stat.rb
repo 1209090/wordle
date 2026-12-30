@@ -6,7 +6,7 @@ def average(array)
 end
 
 def pretty_print(array, rev: true)
-  sorted = array.sort_by(&:last)
+  sorted = array.sort_by { |_, value| value.to_f }
   sorted.reverse! if rev
   sorted.map { _1.join(' ') }.join(', ')
 end
